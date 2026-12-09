@@ -1,4 +1,4 @@
-﻿module video-transcoding-workflow
+module video-transcoding-workflow
 
 go 1.22
 
